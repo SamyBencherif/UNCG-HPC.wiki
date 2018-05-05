@@ -28,7 +28,7 @@
 		- Once you've logged into your Onyen account, you may access [the subscription page](https://improv.itsapps.unc.edu/#ServiceSubscriptionPlace).
 		- Find the service Longleaf and subscribe to it. ([Additional help](http://help.unc.edu/help/how-do-i-get-an-account-on-killdevil-research-computing-cluster/))
 
-1. ## Install Necessary Software *
+1. ## Install Necessary Software
 
 	### Python
 
