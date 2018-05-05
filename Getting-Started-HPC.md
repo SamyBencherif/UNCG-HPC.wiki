@@ -88,9 +88,13 @@ Try typing these commands into your command line (Terminal, Command Prompt, etc)
 
 ## Using SSH and FTP
 
-Now that we know where everything is installed, lets try some practice operations with these tools.
+Now that we know where everything is installed, lets try some demo operations with these tools.
 
+Pick the demo for the software you are using:
 
+- [Filezilla and Putty demo](Apple-OSX-Remote-Shell.md)
+- [Apple OSX remote shell demo](Filezilla-and-Putty.md)
+- [command line tools demo](Command-Line-Remote-Shell.md)
 
 ## Create a Project *
 
