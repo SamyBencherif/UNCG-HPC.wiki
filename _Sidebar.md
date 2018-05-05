@@ -1,3 +1,3 @@
-[Getting Started](https://github.com/SamyBencherif/HPC-webforms/wiki/Getting-Started-HPC)
+[Getting Started using HPCS](https://github.com/SamyBencherif/HPC-webforms/wiki/Getting-Started-HPC)
 
-[Developing HPC Script Gen]()
+[Repository Docs](https://github.com/SamyBencherif/HPC-webforms/wiki/)
