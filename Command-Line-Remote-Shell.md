@@ -1,4 +1,8 @@
 
+This tutorial shows how to use a POSIX shell to create a folder with contents (python script included), move it to a remote server, and execute code via SSH.
+
+We will be using unix.uncg.edu for practice. (Only current UNCG faculty/students will have credentials.)
+
 1. Firstly create a folder.
 	```
 	$ mkdir HelloSSH
