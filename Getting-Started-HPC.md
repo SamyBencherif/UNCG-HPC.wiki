@@ -78,7 +78,7 @@
 
 	![usage of ssh and usage of scp](sshftpoutput.png)
 
-	1. ## Using SSH and FTP
+1. ## Using SSH and FTP
 
 	Now that we know where everything is installed, lets try some demo operations with these tools.
 
