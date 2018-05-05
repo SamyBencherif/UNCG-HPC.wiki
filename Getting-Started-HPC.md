@@ -39,8 +39,7 @@ Longleaf may take more involvement, but it offers a higher degree of control. It
 Check out some examples [here](<link needed&gt;).
 
 ## Generate Configuration
-
-Visit [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
+Visit <a href="https://samybencherif.github.io/HPC-webforms/" target="_blank">this page</a> to generate a configuration script for your job.
 
 ## Moving Files to Cluster
 ## Linux Guide*
