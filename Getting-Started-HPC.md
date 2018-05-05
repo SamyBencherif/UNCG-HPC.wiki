@@ -1,4 +1,3 @@
-# HPC -- Getting Started
 ## What is an HPC?
 
 HPC stands for High Performance Cluster. HPC's are used for computational jobs that are too big for the common personal computer.
