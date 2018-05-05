@@ -1,3 +1,4 @@
+# HPC -- Getting Started
 ## What is an HPC?
 
 HPC stands for High Performance Cluster. HPC's are used for computational jobs that are too big for the common personal computer.
@@ -39,7 +40,8 @@ Longleaf may take more involvement, but it offers a higher degree of control. It
 Check out some examples [here](<link needed&gt;).
 
 ## Generate Configuration
-Visit <a href="https://samybencherif.github.io/HPC-webforms/" target="_blank">this page</a> to generate a configuration script for your job.
+
+Visit [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
 ## Moving Files to Cluster
 ## Linux Guide*
