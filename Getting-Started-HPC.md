@@ -90,6 +90,7 @@
 
 1. ## Create the Project
 
+	Create the project.
 <!--
 	Check out some examples [here](<link needed&gt;).
 
@@ -105,7 +106,7 @@
 		- `deactivate`
 	-->
 
-5. ## Generate Config
+1. ## Generate Config
 
 	Visit [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
