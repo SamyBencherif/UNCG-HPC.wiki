@@ -54,7 +54,7 @@ We will be using unix.uncg.edu for practice. (Only current UNCG faculty/students
 
 1. You will be prompted for your password.
 
-	Once you enter your password the file transfer will initiate. It will list each file it successfully moves to the server
+	Once you enter your password the file transfer will initiate. It will list each file it successfully moves to the server.
 
 1. Connect to the server via remote shell
 	```bash
