@@ -91,26 +91,11 @@
 1. ## Create the Project
 
 	Create the project.
-<!--
-	Check out some examples [here](<link needed&gt;).
-
-	Installing modules
-
-	- `pip install --upgrade pip`
-	- virtualenv
-		- `pip install virtualenv`
-		- `virtualenv venv`
-		- `source venv/bin/activate`
-		- `pip install numpy`
-		- `python yourScript.py`
-		- `deactivate`
-	-->
 
 1. ## Generate Config
 
 	Visit [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
 1. ## Moving Files to Cluster
-
 1. ## Run Job
 1. ## Collect Output
