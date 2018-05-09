@@ -29,19 +29,24 @@
 		- Once you've logged into your Onyen account, you may access [the subscription page](https://improv.itsapps.unc.edu/#ServiceSubscriptionPlace).
 		- Find the service Longleaf and subscribe to it. ([Additional help](http://help.unc.edu/help/how-do-i-get-an-account-on-killdevil-research-computing-cluster/))
 
-*Here below is system specific.*
+1. ## Remote Login
+	Once your account is ready you will be provided with a username and a url depending which cluster you use.
+	- Longleaf: `longleaf.unc.edu`
+	- Henry2: `henry2.ncsu.edu`
 
-Continue reading: [How to access a Unix shell]()
+	To access these machines you will need SSH and FTP clients.
 
-Or if you already have a Unix shell available:
+	*The following steps are system specific.*
 
-Continue reading: [Getting Started with Remote Computing](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
+	If you have a Unix shell available: [Getting Started with Remote Computing](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
+
+	If you are otherwise using a personal computer [continue here.](https://github.com/SamyBencherif/HPC-webforms/wiki/Installing-Software-Personal-Computer.md)
+
+	
 
 ---
 
 Other guides:
-
-[this guide](https://github.com/SamyBencherif/HPC-webforms/wiki/Installing-Software-Personal-Computer.md) on installing the software onto a personal computer.
 
 [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
