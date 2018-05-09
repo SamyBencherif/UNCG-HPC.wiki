@@ -30,30 +30,17 @@
 		- Find the service Longleaf and subscribe to it. ([Additional help](http://help.unc.edu/help/how-do-i-get-an-account-on-killdevil-research-computing-cluster/))
 
 *Here below is system specific.*
+Continue reading: [How to access a Unix shell]()
 
-1. ## Install Necessary Software
+Or if you already have a Unix shell available:
 
-	At the time of writing, UNCG lab computers should come equipped with all the software needed to make use of the clusters.
+Continue reading: [Getting Started with Remote Computing](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
 
-	If you wish to use your own computer see [this guide](https://github.com/SamyBencherif/HPC-webforms/wiki/Installing-Software-Personal-Computer.md) on installing the software onto a personal computer.
+Other guides:
 
-1. ## Create the Project
+[this guide](https://github.com/SamyBencherif/HPC-webforms/wiki/Installing-Software-Personal-Computer.md) on installing the software onto a personal computer.
 
-	Create the project.
+[this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
-1. ## Generate Config
-
-	Visit [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
-
-1. ## Moving Files to Cluster
-
-	Now that everything is installed, lets try some demo operations with these tools.
-
-	Pick the demo for the software you are using:
-	 - [Filezilla and Putty demo](Filezilla-and-Putty.md)
-	<!-- - [Apple OSX remote shell demo](Apple-OSX-Remote-Shell.md) -->
-	- [command line tools demo](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
-
-1. ## Running a Job
-
-1. ## Collect Output
+[Filezilla and Putty demo](Filezilla-and-Putty.md)
+[Apple OSX remote shell demo](Apple-OSX-Remote-Shell.md)
