@@ -38,7 +38,7 @@
 
 	*The following steps are system specific.*
 
-	Linux, Mac: [Getting Started with Remote Computing](https://github.com/SamyBencherif/UNCG-HPC/wiki/Command-Line-Remote-Shell)
+	Linux, Mac: [Getting Started with Remote Computing](Command-Line-Remote-Shell)
 
 	Other Personal Computer: [Installing Necessary Software](Installing-Software-Personal-Computer)
 
@@ -50,5 +50,5 @@ Other guides:
 
 [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
-[Filezilla and Putty demo](Filezilla-and-Putty.md)
-[Apple OSX remote shell demo](Apple-OSX-Remote-Shell.md)
+[Filezilla and Putty demo](Filezilla-and-Putty)
+[Apple OSX remote shell demo](Apple-OSX-Remote-Shell)
