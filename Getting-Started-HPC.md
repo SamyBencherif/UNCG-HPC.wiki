@@ -2,15 +2,15 @@
 
 1. ## Introduction
 
-
+	High Performance Clusters are used to solve problems beyond the scope of traditional personal computers. This document is a starting point for students and faculty who wish to use the technology. Specifically I will offer steps to registering for and using NCSU's Henry2 and UNC-CH's Longleaf Clusters. Please bear in mind these are both shared resources, so it is of the upmost importance you learn how to use them properly.
 
 1. ## Register an Account
 
-	To make use of NC State or Chapel Hill's clusters you must create an account with the corresponding university.
+	To make use of NC State or Chapel Hill's clusters you must create an account with the corresponding university--if you are student you will likely need a faculty sponsor.
 
 	#### Choosing a cluster
 
-	If you are unsure which of the two to use, Henry2 is probably the best choice; it is simpler to use and general purpose--and account registration usually takes less time.
+	If you are unsure which to use, Henry2 is probably the best choice; it is simpler and general purpose--and account registration usually takes less time.
 
 	Longleaf may take more involvement, but it offers a higher degree of control. It is a heterogenous partition based cluster, so you can choose between a few different modes (general purpose, big data, large memory, gpu).
 
@@ -28,6 +28,8 @@
 	1. Subscribe to Cluster
 		- Once you've logged into your Onyen account, you may access [the subscription page](https://improv.itsapps.unc.edu/#ServiceSubscriptionPlace).
 		- Find the service Longleaf and subscribe to it. ([Additional help](http://help.unc.edu/help/how-do-i-get-an-account-on-killdevil-research-computing-cluster/))
+
+*Here below is system specific.*
 
 1. ## Install Necessary Software
 
