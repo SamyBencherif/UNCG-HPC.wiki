@@ -1,7 +1,28 @@
-# HPC -- Getting Started
-1. ## What is an HPC?
+# High Performance Clusters -- Getting Started
 
-	HPC stands for High Performance Cluster. HPC's are used for computational jobs that are too big for the common personal computer.
+1. ## Introduction
+	- HPC
+		- It's a high powered computer
+		- You can take advantage of
+			- large memory sizes
+			- large storage size
+			- high cpu counts
+			- job scheduling interface
+			- interactive interface
+		- It is a shared resource
+			- Do not run jobs on the login node
+			- Do not run processes without using job management tools
+			- Exceptions: cd, ls, vim, scp
+			- Generally moving, looking at, creating project files is fine
+			- Use common sense
+				- Misuse / Abuse of the system will result in a message from system admins
+			- Avoid over-allocation, especially on subsequent runs
+		- Take time to consider if you need a cluster for your project
+			- If project benefits from parallelization (TODO: define what that means)...
+			- (TODO: other ways to determine if the cluster will benefit the project)
+
+	- Research Computation
+	- Hotel Room Analogy & Resource Allocation
 
 1. ## Register an Account
 
@@ -30,19 +51,9 @@
 
 1. ## Install Necessary Software
 
-	University lab computers will come equipped with all the software you need to make use of the clusters.
+	At the time of writing, UNCG lab computers should come equipped with all the software needed to make use of the clusters.
 
 	If you wish to use your own computer see [this guide](https://github.com/SamyBencherif/HPC-webforms/wiki/Installing-Software-Personal-Computer.md) on installing the software onto a personal computer.
-
-1. ## Using SSH and FTP
-
-	Now that we know where everything is installed, lets try some demo operations with these tools.
-
-	Pick the demo for the software you are using:
-
-	<!-- - [Filezilla and Putty demo](Apple-OSX-Remote-Shell.md)
-	- [Apple OSX remote shell demo](Filezilla-and-Putty.md) -->
-	- [command line tools demo](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
 
 1. ## Create the Project
 
@@ -53,5 +64,14 @@
 	Visit [this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
 1. ## Moving Files to Cluster
-1. ## Run Job
+
+	Now that everything is installed, lets try some demo operations with these tools.
+
+	Pick the demo for the software you are using:
+	 - [Filezilla and Putty demo](Filezilla-and-Putty.md)
+	<!-- - [Apple OSX remote shell demo](Apple-OSX-Remote-Shell.md) -->
+	- [command line tools demo](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
+
+1. ## Running a ob
+
 1. ## Collect Output
