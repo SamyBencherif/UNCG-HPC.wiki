@@ -1,7 +1,7 @@
 
-This tutorial shows how to use a Unix shell to create a folder with contents (python script included), move it to a remote server, and execute code via SSH.
+This tutorial shows how to use a local Unix shell to create a folder with contents (python script included), move it to a remote server, and execute code via SSH.
 
-We will be using `unix.uncg.edu` for practice. (Only current UNCG faculty/students will have credentials.)
+We will be using `unix.uncg.edu` as the remote server for practice. (Only current UNCG faculty/students will have credentials.)
 
 1. Firstly create a folder.
 	```bash
