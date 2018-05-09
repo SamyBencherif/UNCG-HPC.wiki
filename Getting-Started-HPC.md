@@ -40,7 +40,7 @@
 
 	Linux, Mac: [Getting Started with Remote Computing](https://github.com/SamyBencherif/UNCG-HPC/wiki/Command-Line-Remote-Shell)
 
-	Other Personal Computer: [Installing Necessary Software](https://github.com/SamyBencherif/UNCG-HPC/wiki/Installing-Software-Personal-Computer.md)
+	Other Personal Computer: [Installing Necessary Software](https://github.com/SamyBencherif/UNCG-HPC/wiki/Installing-Software-Personal-Computer)
 
 	UNCG Lab Computer: Using the App Catalog or Using Citrix
 
