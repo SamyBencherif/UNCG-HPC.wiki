@@ -52,6 +52,6 @@
 	<!-- - [Apple OSX remote shell demo](Apple-OSX-Remote-Shell.md) -->
 	- [command line tools demo](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
 
-1. ## Running a ob
+1. ## Running a Job
 
 1. ## Collect Output
