@@ -38,11 +38,11 @@
 
 	*The following steps are system specific.*
 
-	If you have a Unix shell available: [Getting Started with Remote Computing](https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell)
+	Linux, Mac: [Getting Started with Remote Computing](https://github.com/SamyBencherif/UNCG-HPC/wiki/Command-Line-Remote-Shell)
 
-	If you are otherwise using a personal computer [continue here.](https://github.com/SamyBencherif/HPC-webforms/wiki/Installing-Software-Personal-Computer.md)
+	Other Personal Computer: [Installing Necessary Software](https://github.com/SamyBencherif/UNCG-HPC/wiki/Installing-Software-Personal-Computer.md)
 
-	
+	UNCG Lab Computer: Using the App Catalog or Using Citrix
 
 ---
 
