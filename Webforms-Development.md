@@ -41,7 +41,7 @@ and finally from scriptgen.js
 function getHenryLFS(options) {
 	var script = "";
 	script += `#!/bin/csh\n`
-	script += `#BSUB -n ${options.coreNum}					#number of cores\n`
+	script += `#BSUB -n ${options.coreNum}			#number of cores\n`
 
         //...
 
