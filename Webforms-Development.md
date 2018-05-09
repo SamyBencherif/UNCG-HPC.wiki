@@ -41,7 +41,7 @@ and finally from scriptgen.js
 function getHenryLFS(options) {
 	var script = "";
 	script += `#!/bin/csh\n`
-	script += `#BSUB -n ${options.coreNum}										#number of cores\n`
+	script += `#BSUB -n ${options.coreNum}					#number of cores\n`
 
         //...
 
@@ -51,6 +51,6 @@ function getHenryLFS(options) {
 }
 ```
 
-In order to add or modify support for a parameter, each of these three files must be visited. First to create an input space for the user, secondly to validate inputs (eg prevent decimal values from making it into the shell script), and thirdly to generate the source and download the file.
+In order to add or modify support for a parameter, each of these three files must be visited. First to create an input space for the user, secondly to validate inputs (eg prevent decimal values from making it into the shell script), and thirdly to generate and download the source file.
 
    
