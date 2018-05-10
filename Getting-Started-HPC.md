@@ -1,6 +1,6 @@
 # High Performance Clusters -- Getting Started
 
-1. ## Introduction
+1. ## HPC Introduction
 
 	High Performance Clusters are used to solve problems beyond the scope of traditional personal computers. This document is a starting point for students and faculty who wish to use the technology. Specifically I will offer steps to registering for and using NCSU's Henry2 and UNC-CH's Longleaf Clusters. Please bear in mind these are both shared resources, so it is of the upmost importance you learn how to use them properly.
 
@@ -29,26 +29,32 @@
 		- Once you've logged into your Onyen account, you may access [the subscription page](https://improv.itsapps.unc.edu/#ServiceSubscriptionPlace).
 		- Find the service Longleaf and subscribe to it. ([Additional help](http://help.unc.edu/help/how-do-i-get-an-account-on-killdevil-research-computing-cluster/))
 
-1. ## Remote Login
-	Once your account is ready you will be provided with a username and a url depending which cluster you use.
+1. ## Proper Use
+
+	
+
+1. ## Remote Computing Protocols
+
+	Unlike a personal computer, you typically do not need to come in contact with a cluster to use it. Both Longleaf and Henry2 can be accessed with the following two protocols:
+
+	1. **FTP**, which stands for **F**ile **T**ransfer **P**rotocol, is the easiest way to copy your project files onto the cluster.
+
+	1. **SSH**, which stands for **S**ecure **Sh**ell, is used to run commands on a remote machine.
+
+	Before you can make use of these protocols you will need two identifiers. The first identifier is your *username*, it will be provided to you once your account is ready. The second identifier is the *domain name*. The domains are listed below.
+
 	- Longleaf: `longleaf.unc.edu`
 	- Henry2: `henry2.ncsu.edu`
 
-	To access these machines you will need SSH and FTP clients.
-
-	*The following steps are system specific.*
-
-	Linux, Mac: [Getting Started with Remote Computing](Command-Line-Remote-Shell)
-
-	Other Personal Computer: [Installing Necessary Software](Installing-Software-Personal-Computer)
-
-	UNCG Lab Computer: Using the App Catalog or Using Citrix
+	*Keep track of these two identifiers before continuing.*
 
 ---
 
-Other guides:
+## Next Steps
 
-[this page](https://samybencherif.github.io/HPC-webforms/) to generate a configuration script for your job.
 
-[Filezilla and Putty demo](Filezilla-and-Putty)
-[Apple OSX remote shell demo](Apple-OSX-Remote-Shell)
+
+Tutorials
+
+- Installing-Software-Personal-Computer
+- using a UNCG Lab or Library Computer
