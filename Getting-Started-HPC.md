@@ -31,7 +31,9 @@
 
 1. ## Proper Use
 
-	
+	As with any shared resource, there are special rules and requirements to follow when using High Performance Clusters. The organization is much like that of a hotel. When you log on to a cluster you will be situated on its login node, this is like the lobby of the hotel. *Do not sleep in the lobby*. The lobby is the place for making reservations. Similarly, the login node is the place to make reservations for your program. You should never run significant processes from the login node--instead use the appropriate commands to make and manage "reservations" (known as jobs) on the cluster.
+
+	Henry2 and Longleaf both use job management systems. They are put in place to make sure the system is fairly distributed among its users.
 
 1. ## Remote Computing Protocols
 
