@@ -1,0 +1,158 @@
+#+1525812114
+passwd
+#+1525812162
+pwd
+#+1525812175
+touch Hello-Henry2
+#+1525812231
+cat hello-henry2
+#+1525813493
+vim
+#+1525813495
+top
+#+1525813505
+top -u sabenche
+#+1525813528
+vim hello-henry2
+#+1525964233
+bhist -u sabenche
+#+1525964255
+bjobs -u sabenche
+#+1525964261
+cd log
+#+1525964279
+bsub < henry2-config
+#+1525964300
+bjobs 490724
+#+1525964582
+bjobs --help
+#+1525964588
+bhist --help
+#+1525964660
+bhist -n 4
+#+1525964683
+bhist -n 1
+#+1525964690
+help
+#+1525964827
+cat myfile.txt
+#+1525964834
+cat myprog.py
+#+1525964851
+cat myfile.txt "\n"
+#+1525964859
+cat myfile.txt | "\n"
+#+1525964865
+cat myfile.txt | printf \n
+#+1525964871
+cat myfile.txt ; printf \n
+#+1525964879
+clea
+#+1525964883
+cat myfile.txt ; printf "\n"
+#+1525964892
+python myprog.py
+#+1525965521
+bpeek
+#+1525965632
+bsub -I -q gpu -R "select[ngpus>0] rusage[ngpus_shared=2]" -m n3h39 tcsh
+#+1525965880
+bqueues | grep sabenche
+#+1525966182
+cd ..
+#+1525966205
+bub < HelloSSH/henry2-config.sh
+#+1525966238
+bqueue
+#+1525966254
+bqueues
+#+1525966274
+ls HelloSSH/log/
+#+1525966297
+cat HelloSSH/log/out.490804
+#+1525966364
+chmod HelloSSH/henry2-config.sh
+#+1525966369
+chmod +x HelloSSH/henry2-config.sh
+#+1525966389
+cat HelloSSH/log/err.490804
+#+1525966410
+cat HelloSSH/log/out.490833
+#+1525966423
+cat HelloSSH/log/err.490833
+#+1525966444
+chmod +x HelloSSH/myprog.py
+#+1525966456
+chmod -x HelloSSH/henry2-config.sh
+#+1525966531
+cat HelloSSH/log/err.490845
+#+1525966563
+csh
+#+1525966565
+`print("Python says: " + open("myfile.txt").read())
+#+1525966571
+print ( "Python says: " + open ( "myfile.txt" ) .read ( ) )
+#+1525966578
+hostname
+#+1525966594
+vim HelloSSH/myprog.py
+#+1525966698
+bsub < HelloSSH/henry2-config.sh
+#+1525966738
+cat HelloSSH/log/err.491059
+#+1525966762
+rm HelloSSH/log/*
+#+1525966812
+cat logs
+#+1525966817
+cat log
+#+1525966828
+ls log/
+#+1525966923
+bhist
+#+1525967021
+cat /usr/local/apps/python/python2713.csh
+#+1525967052
+source /usr/local/apps/python/python2713.csh
+#+1525967058
+import time
+#+1525967121
+clear
+#+1525967123
+cd
+#+1525967147
+chmod -x ./HelloSSH/myprog.py
+#+1525967151
+ls HelloSSH/
+#+1525967155
+./HelloSSH/myprog.py
+#+1525967264
+cd HelloSSH/
+#+1525967297
+bjobs
+#+1525967317
+ls log
+#+1525967321
+cat log/err.491248
+#+1525967333
+vim HelloSSH/henry2-config.sh
+#+1525967348
+vim henry2-config.sh
+#+1525967398
+bsub < henry2-config.sh
+#+1525967401
+watch bjobs
+#+1525967423
+cat log/491256.err
+#+1525967427
+cat log/491256.out
+#+1525967440
+cat log/out.491256
+#+1525967526
+cat log/err.491256
+#+1525967713
+ls
+#+1525967739
+echo hooray! > IDidIt.txt
+#+1525967748
+exit

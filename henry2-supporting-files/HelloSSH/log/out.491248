@@ -1,0 +1,51 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@n2c1-11>
+Subject: Job 491248: <#!/bin/csh;#BSUB -n 1										#number of cores;#BSUB -W 2										#Wall time;#BSUB -R "rusage[mem=10]  span[hosts=1]"		#Memory per core requested 10 mb;source /usr/local/apps/python/python2713.csh;#BSUB -o log/out.%J						#output file location;#BSUB -e log/err.%J						#error file location;python ./HelloSSH/myprog.py							#code to run> in cluster <henry2> Exited
+
+Job <#!/bin/csh;#BSUB -n 1										#number of cores;#BSUB -W 2										#Wall time;#BSUB -R "rusage[mem=10]  span[hosts=1]"		#Memory per core requested 10 mb;source /usr/local/apps/python/python2713.csh;#BSUB -o log/out.%J						#output file location;#BSUB -e log/err.%J						#error file location;python ./HelloSSH/myprog.py							#code to run> was submitted from host <login02.hpc.ncsu.edu> by user <sabenche> in cluster <henry2> at Thu May 10 11:48:07 2018.
+Job was executed on host(s) <n2c1-11>, in queue <debug>, as user <sabenche> in cluster <henry2> at Thu May 10 11:48:14 2018.
+</home/sabenche> was used as the home directory.
+</home/sabenche/HelloSSH> was used as the working directory.
+Started at Thu May 10 11:48:14 2018.
+Terminated at Thu May 10 11:48:15 2018.
+Results reported at Thu May 10 11:48:15 2018.
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/csh
+#BSUB -n 1										#number of cores
+#BSUB -W 2										#Wall time
+#BSUB -R "rusage[mem=10]  span[hosts=1]"		#Memory per core requested 10 mb
+source /usr/local/apps/python/python2713.csh
+#BSUB -o log/out.%J						#output file location
+#BSUB -e log/err.%J						#error file location
+python ./HelloSSH/myprog.py							#code to run
+
+------------------------------------------------------------
+
+Exited with exit code 2.
+
+Resource usage summary:
+
+    CPU time :                                   0.20 sec.
+    Max Memory :                                 -
+    Average Memory :                             -
+    Total Requested Memory :                     10.00 MB
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              -
+    Max Threads :                                -
+    Run time :                                   1 sec.
+    Turnaround time :                            8 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <log/err.491248> for stderr output of this job.
+

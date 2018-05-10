@@ -1,0 +1,1 @@
+- Modified henry-config.sh (local paths are better)
