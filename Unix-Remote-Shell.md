@@ -68,6 +68,8 @@ The following is written for Mac and Linux users. If you are running Windows ple
 	Once you enter your password the file transfer will initiate. It will list each file it successfully moves to the server.
 
 1. Connect to the server via remote shell
+
+	(NOTE: you will need a VPN for longleaf if you are not located at UNC's main campus)
 	```bash
 	$ ssh YOURUSERNAME@HPCDOMAIN
 	```
