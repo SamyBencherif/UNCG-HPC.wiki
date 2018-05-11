@@ -31,9 +31,13 @@
 
 1. ## Proper Use
 
-	As with any shared resource, there are special rules and requirements to follow when using High Performance Clusters. The organization is much like that of a hotel. When you log on to a cluster you will be situated on its login node, this is like the lobby of the hotel. *Do not sleep in the lobby*. The lobby is the place for making reservations. Similarly, the login node is the place to make reservations for your program. You should never run significant processes from the login node--instead use the appropriate commands to make and manage "reservations" (known as jobs) on the cluster.
+	As with any shared resource, there are special rules and requirements to follow when using High Performance Clusters. The organization is much like that of a hotel. When you log on to a cluster you will be situated in its login node, this is like the lobby of the hotel. *Do not sleep in the lobby*. The lobby is the place for making reservations. Similarly, the login node is the place to make reservations for your program--**do not run significant processes on the login node**.
 
-	Henry2 and Longleaf both use job management systems. They are put in place to make sure the system is fairly distributed among its users.
+	Henry2 and Longleaf both use job management systems. They are put in place to make sure the systems are fairly distributed among its users. Just like you wouldn't go to a hotel and demand a room without reservation, you should not try to run processes on the compute nodes without using the job scheduler. Depending on the amount of resources requested there will be a delay before a job is executed; more resources generally means more waiting.
+
+	It is acceptable however to traverse directories and create/move/delete files from login nodes. File operations tend to not be very cpu or memory intensive. You can view your resource impact using the [`top`](http://www.manpages.info/freebsd/top.1.html) command. Note that your home directory (the default working directory) is not suitable for large files. Instead it should be used to store only programs, logs, and reasonably small files. Scratch storage is designed for large amounts of data (typically in TBs) but it is only kept temporarily (about 21 or 35 days). Each cluster comes with different storage volumes that serve different purposes--do your research before using them.
+
+	Please read more about the [Henry2](https://projects.ncsu.edu/hpc/Documents/BladeCenter/GettingStartedbc.php) or [Longleaf](https://help.unc.edu/subject/longleaf/).
 
 1. ## Remote Computing Protocols
 
@@ -54,9 +58,9 @@
 
 ## Next Steps
 
+Choose the one that applies to you.
 
+- [I am using a Personal Computer.](Installing-Software-Personal-Computer)
+- I am using a UNCG Lab or Library Computer
 
-Tutorials
-
-- Installing-Software-Personal-Computer
-- using a UNCG Lab or Library Computer
+TODO: should I link this to a windows tutorial or should I have a choice of OS?

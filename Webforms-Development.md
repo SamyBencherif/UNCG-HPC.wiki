@@ -5,7 +5,7 @@ This application generates the configuration scripts needed to use High Performa
 1. index.html   -- defines page layout
 1. delegate.js  -- defines page behaviors
 1. scriptgen.js -- converts parameters to a script and downloads
-  
+
 These are some sections related to "number of processors":
 
 from index.html
@@ -53,4 +53,4 @@ function getHenryLFS(options) {
 
 In order to add or modify support for a parameter, each of these three files must be visited. First to create an input space for the user, secondly to validate inputs (eg prevent decimal values from making it into the shell script), and thirdly to generate and download the source file.
 
-   
+

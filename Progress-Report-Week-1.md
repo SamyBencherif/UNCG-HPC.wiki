@@ -2,8 +2,8 @@ As I near the conclusion of my first week on the project I'd like to take a mome
 
 Below are links to my progress in 1) the config script generator and 2) documentation through the steps involved with remote computing.
 
-A script generation tool: https://samybencherif.github.io/HPC-webforms/ 
+A script generation tool: https://samybencherif.github.io/UNCG-HPC
 (I've since added support for Longleaf as well)
 
-Layman HPC documentation: https://github.com/SamyBencherif/HPC-webforms/wiki/Getting-Started-HPC
-SSH and SCP tutorial: https://github.com/SamyBencherif/HPC-webforms/wiki/Command-Line-Remote-Shell
+Layman HPC documentation: https://github.com/SamyBencherif/UNCG-HPC/wiki/Getting-Started-HPC
+SSH and SCP tutorial: https://github.com/SamyBencherif/UNCG-HPC/wiki/Command-Line-Remote-Shell
