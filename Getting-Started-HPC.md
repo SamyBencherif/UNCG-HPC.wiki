@@ -49,8 +49,16 @@
 
 	Before you can make use of these protocols you will need two identifiers. The first identifier is your *username*, it will be provided to you once your account is ready. The second identifier is the *domain name*. The domains are listed below.
 
-	- Longleaf: `longleaf.unc.edu`
-	- Henry2: `henry2.ncsu.edu`
+	- Longleaf:
+	- Henry2:
+
+		`login01.hpc.ncsu.edu`
+
+		`login02.hpc.ncsu.edu`
+
+		`login03.hpc.ncsu.edu`
+
+		`login04.hpc.ncsu.edu`
 
 	*Keep track of these two identifiers before continuing.*
 
@@ -61,6 +69,6 @@
 Choose the one that applies to you.
 
 - [I am using a Personal Computer.](Installing-Software-Personal-Computer)
-- I am using a UNCG Lab or Library Computer
+- [I am using a UNCG Lab or Library Computer](Windows-Remote-Shell)
 
 TODO: should I link this to a windows tutorial or should I have a choice of OS?
