@@ -42,7 +42,7 @@ The following is written for Mac and Linux users. If you are running Windows ple
 
 1. Download the script and move it to `HelloSSH`. You may rename the file but keep the `.sh` extension and avoid using spaces.
 
-	![Chrome screenshot of config generator](henry2-screenshots/dragscript.PNG)
+	![screenshot of dragging download](henry2-screenshots/dragscript.png)
 
 
 1. List the files in our folder
