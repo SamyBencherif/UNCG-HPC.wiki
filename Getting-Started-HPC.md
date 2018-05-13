@@ -50,6 +50,7 @@
 	Before you can make use of these protocols you will need two identifiers. The first identifier is your *username*, it will be provided to you once your account is ready. The second identifier is the *domain name*. The domains are listed below.
 
 	- Longleaf:
+		`longleaf.unc.edu`
 	- Henry2:
 
 		`login01.hpc.ncsu.edu`
