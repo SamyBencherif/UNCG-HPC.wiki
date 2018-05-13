@@ -37,7 +37,7 @@ The following is written for Windows users. If you are running Mac OSX or Linux 
 
 1. Download the script and move it to `HelloSSH`. You may rename the file but keep the `.sh` extension and avoid using spaces.
 
-	![Chrome screenshot of config generator](henry2-screenshots/dragscript.PNG)
+	![Screenshot of dragging download](henry2-screenshots/dragscript.png)
 
 	Now the project folder is ready. Follow the next four steps to copy it over to the cluster.
 
