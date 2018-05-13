@@ -1,5 +1,5 @@
-* [Week 1](https://github.com/SamyBencherif/UNCG-HPC/wiki/Progress-Report-Week-1)
-* Week 2
+* [Week 1](Progress-Report-Week-1)
+* [Week 2](Progress-Report-Week-2)
 * Week 3
 * Week 4
 * Week 5
