@@ -61,7 +61,7 @@
 
 		`login04.hpc.ncsu.edu`
 
-	*Keep track of these two identifiers before continuing.*
+	*Keep track of the two identifiers you need before continuing.*
 
 ---
 
