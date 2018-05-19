@@ -6,7 +6,7 @@ This week I took steps in preparation to writing the network construction progra
 
 1. Collected statistics about FieldsOfStudy.txt
 
-1. Created Onyen Account (PID received May 18th)
+1. Created Onyen Account (PID received May 18th) and subscribed to Longleaf
 
 I used the following resources:
 
