@@ -8,7 +8,7 @@ This week I took steps in preparation to writing the network construction progra
 
 1. Created Onyen Account (PID received May 18th) and subscribed to Longleaf
 
-1. Wrote PyUnit tests to validate data files
+1. Wrote [PyUnit tests](https://github.com/SamyBencherif/UNCG-HPC/blob/master/mag-interop-src/tests/validateDataFiles.py) to validate data files
 
 I used the following resources:
 
