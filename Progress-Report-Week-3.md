@@ -18,7 +18,3 @@ I used the following resources:
 - NetworkX Documentation
 - Latex Reference
 - Python TextIOWrapper reference
-
-To do:
-
-- Look into <https://www.grid.ac/>
