@@ -12,8 +12,8 @@ This week I took steps in preparation to writing the network construction progra
 
 I used the following resources:
 
-- Vim Reference
 - Git Reference
+- Vim Reference
 - Less Manual
 - NetworkX Documentation
 - Latex Reference
