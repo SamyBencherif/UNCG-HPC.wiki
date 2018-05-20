@@ -8,6 +8,8 @@ This week I took steps in preparation to writing the network construction progra
 
 1. Created Onyen Account (PID received May 18th) and subscribed to Longleaf
 
+1. Wrote PyUnit tests to validate data files
+
 I used the following resources:
 
 - Vim Reference
