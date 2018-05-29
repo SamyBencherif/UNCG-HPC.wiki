@@ -1,1 +1,3 @@
 - Established "first contact" with Longleaf
+- Unit Tests
+- Transferring MAG database onto longleaf scratch (taking longer than expected)
